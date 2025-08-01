@@ -1,4 +1,4 @@
-Visual Studio Code Extension for Docker
+LJGM Visual Studio Code Extension for Docker
 
 Copyright (c) Microsoft Corporation
 
